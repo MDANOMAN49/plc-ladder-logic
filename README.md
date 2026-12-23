@@ -1,5 +1,4 @@
-# Traffic Light Controller — Allen-Bradley CompactLogix L16ER (EET 2410 Lab 5)
-
+# Traffic Light Controller — Allen-Bradley CompactLogix L16ER 
 6-phase intersection traffic light controller built with **Studio 5000** ladder logic on an **Allen-Bradley CompactLogix L16ER** PLC and powered by a **Siemens SITOP 24VDC** power supply.
 
 ## Files
