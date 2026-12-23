@@ -4,8 +4,9 @@
 
 ## Files
 - [Lab Report & Ladder Logic (PDF)](docs/traffic-light-lab-report.pdf)
-- [Hardware Demo Video (MP4)](media/traffic-light-demo.mp4)
+- [Hardware Demo Video (MP4)](https://github.com/user-attachments/assets/b7533120-7598-44ed-bc98-1146ba600fca
 
+https://github.com/user-attachments/assets/7971686d-11b1-4100-b7d7-808dc4cf7889
 ## Highlights
 - **6 Cascading Timers (`Phase_Timer1`–`Phase_Timer6`):** Uses `.TT` (Timer Timing) bits in parallel branches to drive outputs directly without complex latching routines.
 - **Continuous Loop Fix:** Placed an `XIO Phase_Timer6.DN` contact in front of `Phase_Timer1` so the sequence resets cleanly after Phase 6 instead of freezing.
